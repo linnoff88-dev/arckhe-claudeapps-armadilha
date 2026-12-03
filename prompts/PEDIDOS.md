@@ -5,7 +5,7 @@ Cole no Claude Code ou no Codex, aberto numa pasta sua. Nenhum pedido muda nada 
 ## 1. O teste das seis correntes (o pedido do guia)
 
 ```text
-Leia o repositório https://github.com/inematds/claudeapps-armadilha (README, CORRENTES.md e kit/).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-claudeapps-armadilha (README, CORRENTES.md e kit/).
 Depois me pergunte quais apps eu instalei pelo Claude ("Install as app") ou quais páginas do Claude eu uso
 toda semana. Para cada um, me peça o código (no Claude: menu do artefato > copiar ou baixar) e salve numa
 pasta "meus-apps/<nome>/" aqui. Rode python3 kit/verificar_app.py em cada pasta e me explique, em linguagem

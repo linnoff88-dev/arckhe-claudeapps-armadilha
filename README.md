@@ -1,6 +1,6 @@
 # A armadilha do /APPs do Claude
 
-[![A armadilha do /APPs do Claude: o app que você instala no Claude não é seu](guia/assets/banner.jpg)](https://inematds.github.io/claudeapps-armadilha/guia/)
+[![A armadilha do /APPs do Claude: o app que você instala no Claude não é seu](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,14 +14,14 @@ Para usar, basta colar um pedido no Claude Code ou no Codex.
 
 ## 📖 Guia de uso
 
-Guia completo (o que é, as seis correntes, como começar): **https://inematds.github.io/claudeapps-armadilha/guia/**
+Guia completo (o que é, as seis correntes, como começar): **https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/**
 
 ## Para começar (sem programar)
 
 Abra o Claude Code ou o Codex numa pasta nova e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/claudeapps-armadilha (README, CORRENTES.md e kit/). Depois me pergunte
+Leia o repositório https://github.com/linnoff88-dev/arckhe-claudeapps-armadilha (README, CORRENTES.md e kit/). Depois me pergunte
 quais apps eu instalei pelo Claude ("Install as app") ou quais páginas do Claude eu uso toda semana. Para cada um, me
 peça o código (no Claude: abrir o artifact e copiar ou baixar) e salve numa pasta "meus-apps/<nome>/" aqui. Rode o teste
 das seis correntes (kit/verificar_app.py) em cada pasta e me explique, em linguagem simples, quais correntes prendem cada
@@ -52,9 +52,9 @@ Detalhes, limites completos e fontes: [CORRENTES.md](CORRENTES.md).
 | Para quê | o **app seu**, que você usa todo dia | a **página compartilhada por link** |
 | Onde roda | no seu computador (sem internet) e na tela do celular | num computador ou servidor seu, aberto por link |
 | Quem usa | você (e quem você instalar) | várias pessoas pelo endereço |
-| Link | [inematds/apps-free](https://github.com/inematds/apps-free) | [inematds/artefatos-livres](https://github.com/inematds/artefatos-livres) |
+| Link | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
 
-Para escolher **quais** apps vale a pena criar no Claude: [Apps do Claude — o filtro do app](https://inematds.github.io/apps-do-claude/guia/).
+Para escolher **quais** apps vale a pena criar no Claude: [Apps do Claude — o filtro do app](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/).
 
 ---
 
@@ -63,7 +63,7 @@ Para escolher **quais** apps vale a pena criar no Claude: [Apps do Claude — o 
 Requisitos: Python 3.8+ (só a biblioteca padrão). Não usa rede, não instala nada, não executa o app.
 
 ```bash
-git clone https://github.com/inematds/claudeapps-armadilha && cd claudeapps-armadilha
+git clone https://github.com/linnoff88-dev/arckhe-claudeapps-armadilha && cd claudeapps-armadilha
 python3 kit/verificar_app.py kit/exemplos/app-preso.html          # relatório em texto
 python3 kit/verificar_app.py meus-apps/<nome>/ --json             # pasta inteira, saída JSON
 python3 -m unittest discover -s kit -v                             # testes (8)
@@ -101,10 +101,10 @@ de texto legível.
 |---|---|---|---|
 | 1 | Conferir os fatos | ler a ajuda oficial do Claude e atualizar `CORRENTES.md` com a data | 🧠 |
 | 2 | Testar o kit | `python3 -m unittest discover -s kit -v` → 8 OK | ⚙️ |
-| 3 | Guia | `guia/index.html` (PT) → `inema-traduz` → `guia/en/`, `guia/es/`; revisor independente | 🧠 |
+| 3 | Guia | `guia/index.html` (PT) → `arckhe-traduz` → `guia/en/`, `guia/es/`; revisor independente | 🧠 |
 | 4 | Publicar | `git push` (GitHub Pages via Actions) + portal (`atualiza-portal`) | 🧠 |
 | 5 | Vídeos | explicavideo (lives4) + reel r7ex; o embed entra no `#video` dos 3 guias | 🧠 ⚙️ |
-| 6 | Telegram | tópico no INEMA.CCODE com o link do guia e do vídeo | 🧠 |
+| 6 | Telegram | tópico no ARCKHÉ AI.CCODE com o link do guia e do vídeo | 🧠 |
 | 7 | Usar | a pessoa cola o pedido; a IA roda `kit/verificar_app.py` nos apps dela | 🤖 |
 
 ## Roadmap · Playbook · Kit
@@ -122,4 +122,4 @@ Lidas em 29/11/2026. O recurso está em teste (beta): confira antes de decidir.
 
 ---
 
-Kit grátis do [INEMA.CLUB](https://inema.club).
+Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha).
