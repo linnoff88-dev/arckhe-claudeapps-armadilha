@@ -1,6 +1,6 @@
 # La trampa de los /APPs de Claude
 
-[![La trampa de los /APPs de Claude: la app que instalas en Claude no es tuya](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/es/)
+[![La trampa de los /APPs de Claude: la app que instalas en Claude no es tuya](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/)](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -52,7 +52,7 @@ Detalles, límites completos y fuentes: [CORRENTES.md](CORRENTES.md).
 | Para qué | **tu propia app**, la que usas todos los días | la **página compartida por enlace** |
 | Dónde funciona | en tu computadora (sin internet) y en la pantalla del celular | en una computadora o servidor tuyo, se abre por enlace |
 | Quién la usa | tú (y las personas a quienes se la instales) | varias personas mediante la dirección |
-| Enlace | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Enlace | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/arckhe-apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 Para elegir **qué** apps vale la pena crear en Claude: [Apps de Claude — el filtro de la app](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/es/).
 

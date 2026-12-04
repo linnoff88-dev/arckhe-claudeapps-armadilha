@@ -1,6 +1,6 @@
 # The Claude /APPs trap
 
-[![The Claude /APPs trap: the app you install in Claude isn't yours](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/en/)
+[![The Claude /APPs trap: the app you install in Claude isn't yours](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/)](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -52,7 +52,7 @@ Details, full limits and sources: [CORRENTES.md](CORRENTES.md).
 | What for | **your own app**, the one you use every day | the **page shared by link** |
 | Where it runs | on your computer (without internet) and on your phone screen | on your own computer or server, opened by link |
 | Who uses it | you (and whoever you install it for) | several people through the address |
-| Link | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Link | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/arckhe-apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 To choose **which** apps are worth creating in Claude: [Claude Apps — the app filter](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/en/).
 

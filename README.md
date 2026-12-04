@@ -52,7 +52,7 @@ Detalhes, limites completos e fontes: [CORRENTES.md](CORRENTES.md).
 | Para quê | o **app seu**, que você usa todo dia | a **página compartilhada por link** |
 | Onde roda | no seu computador (sem internet) e na tela do celular | num computador ou servidor seu, aberto por link |
 | Quem usa | você (e quem você instalar) | várias pessoas pelo endereço |
-| Link | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/artefatos-livres) |
+| Link | [linnoff88-dev/apps-free](https://github.com/linnoff88-dev/arckhe-apps-free) | [linnoff88-dev/artefatos-livres](https://github.com/linnoff88-dev/arckhe-artefatos-livres) |
 
 Para escolher **quais** apps vale a pena criar no Claude: [Apps do Claude — o filtro do app](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/guia/).
 
