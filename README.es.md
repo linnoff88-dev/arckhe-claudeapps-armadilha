@@ -122,4 +122,4 @@ Leídas el 29/11/2026. La función está en prueba (beta): verifícalo antes de 
 
 ---
 
-Kit gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha).
+Kit gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/).

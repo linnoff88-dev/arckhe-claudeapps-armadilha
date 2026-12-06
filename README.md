@@ -122,4 +122,4 @@ Lidas em 29/11/2026. O recurso está em teste (beta): confira antes de decidir.
 
 ---
 
-Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha).
+Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claudeapps-armadilha/).
